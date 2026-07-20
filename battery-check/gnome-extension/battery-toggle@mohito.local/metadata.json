@@ -1,0 +1,7 @@
+{
+    "uuid": "battery-toggle@mohito.local",
+    "name": "Battery Check Toggle",
+    "description": "Enabling/disabling this extension starts and stops the battery-check.service systemd user unit. No panel icon — control it from the Extensions app.",
+    "shell-version": ["45", "46", "47", "48"],
+    "url": ""
+}
